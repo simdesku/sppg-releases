@@ -1,10 +1,11 @@
 {
-  "app_name": "SPPG-Admin",
-  "latest_version": "1.0.0",
-  "release_date": "2026-12-07",
-  "download_url": "",
-  "sha256": "",
-  "changelog": [
-    "Rilis perdana SPPG-Admin v1.0.0"
-  ]
+    "latest_version":  "1.0.1",
+    "app_name":  "SPPG-Admin",
+    "changelog":  [
+                      "Uji coba update otomatis online",
+                      "Optimalisasi performa"
+                  ],
+    "sha256":  "fa235281fefc8398cf4e7ade101507cbfebe7401f7fd1b3c542557974dcfd941",
+    "download_url":  "https://github.com/simdesku/sppg-releases/releases/download/v1.0.1/SPPG_Patch_v1.0.1.zip",
+    "release_date":  "2026-12-07"
 }
